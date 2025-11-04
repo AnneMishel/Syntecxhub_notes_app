@@ -1,0 +1,161 @@
+/* 🌈 Modern Notes App Styling */
+body {
+  background: linear-gradient(135deg, #c3cfe2 0%, #c2e9fb 100%);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* 🧱 Main Container */
+.app-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.app-container.dark {
+  background: #2c2c2c;
+  color: #f1f1f1;
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.05);
+}
+
+/* 🌙 Dark mode input + buttons */
+.app-container.dark input,
+.app-container.dark .search-bar {
+  background-color: #444;
+  color: white;
+  border: 1px solid #666;
+}
+
+.app-container.dark button {
+  background-color: #555;
+  color: white;
+}
+
+/* 🪶 Header */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.dark h1 {
+  color: #fff;
+}
+
+/* 🌙 Toggle Button */
+.toggle-mode {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  float: right;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+.toggle-mode:hover {
+  background: #0056b3;
+}
+
+/* 🖊️ Input Section */
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+/* 🧭 Buttons */
+button {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* 🗒️ Notes List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f9f9f9;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+/* ✏️ Edit / Delete Buttons */
+li button {
+  margin-left: 8px;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+li button:first-child {
+  background-color: #28a745;
+}
+
+li button:first-child:hover {
+  background-color: #1f7e32;
+}
+
+li button:last-child {
+  background-color: #dc3545;
+}
+
+li button:last-child:hover {
+  background-color: #b02a37;
+}
+
+/* 🔍 Search Bar */
+.search-bar {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
